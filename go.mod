@@ -1,0 +1,7 @@
+module go.jcbhmr.com/modzip
+
+go 1.25.0
+
+toolchain go1.26.3
+
+require golang.org/x/mod v0.36.0
